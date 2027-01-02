@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  Versão 0.2.47 · Windows 10 e 11 · Sem cartão para testar · <a href="https://notabox.pages.dev">Site oficial: notabox.pages.dev</a>
+  Versão 0.2.48 · Windows 10 e 11 · Sem cartão para testar · <a href="https://notabox.pages.dev">Site oficial: notabox.pages.dev</a>
 </p>
 
 <p align="center">
